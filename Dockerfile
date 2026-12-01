@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Stage 1: Chef - prepare recipe
-FROM rust:1.96-slim-bookworm AS chef
+FROM rust:1.100-slim-bookworm@sha256:e7e97f5b70b6b2ddad4aa07a235d2cf56863618ea254483aebf9e93fbac6f3bc AS chef
 RUN cargo install cargo-chef --version 0.1.71 --locked
 WORKDIR /app
 
